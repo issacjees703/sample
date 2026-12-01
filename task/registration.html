@@ -1,0 +1,129 @@
+<html>
+    <head>
+        <title>Employee Registration</title>
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+            nav a {
+                color: white;
+                text-decoration: none;
+                margin: 10px;
+            }
+            body {
+                font-family: Arial, sans-serif;
+                margin:0
+            }
+            nav{
+                padding: 15px;
+                text-align: center;
+                cursor: pointer;
+                background-color: #02274d;
+                width: 100%;
+            }
+            nav a:hover {
+                background-color: #10a77e;
+                padding: 10px;
+                border-radius: 5px;
+            }
+            form {
+                max-width: 600px;
+                margin: 25px auto;
+                padding: 25px;
+                background-color: white;
+                border-radius: 10px;
+            }
+            label {
+                display: inline-block;
+                width: 150px;
+            }
+            textarea 
+            {
+             width: 550px;
+             height: 85px;
+             border-radius:15px;
+}
+            h1{
+                text-align: center;
+                color: white;
+                background-color: #02274d;
+                margin-top: -15px;
+                border-radius: 10px;
+
+            }
+            input[type="text"], input[type="email"], input[type="tel"], select
+            {
+                width: 60%;
+                max-width: 100%;
+                padding: 8px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+            input[type="checkbox"][value="Hindi"], input[type="checkbox"][value="Tamil"]
+            {       
+             margin-left:158px;
+             margin-top: 13px;
+            }
+            input[type="submit"], input[type="reset"] {
+                background-color: #436ce8;
+                color: white;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                margin-left: 130px;
+            }
+            input[type="submit"]:hover {
+                background-color: #10a77e;
+            }
+             input[type="reset"]:hover {
+                background-color: #10a77e;
+            }
+        </style> 
+    </head>
+    <body bgcolor="lightblue">
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav> 
+        <form>
+          <h1>Employee Registration Form</h1>
+          <label>Title:</label>
+          <input type="radio" name="title" value="Mr"> Mr
+          <input type="radio" name="title" value="Mrs"> Mrs
+          <input type="radio" name="title" value="Ms"> Ms<br><br>
+          <label>First Name:</label>
+        <input type="text" name="fname"><br><br>
+        <label>Last Name:</label>
+        <input type="text" name="lname"><br><br>
+        <label>Mail Address:</label>
+        <input type="email" name="mail"><br><br>
+        <label>City:</label>
+        <input type="text" name="city"><br><br>
+        <label>State:</label>
+        <select>
+            <option value="Nil">Choose a state</option>
+            <option value="Kerala">Kerala</option>
+            <option value="Tamil Nadu">Tamil Nadu</option>
+            <option value="Karnataka">Karnataka</option>
+        </select><br><br>
+        <label>Zip Code:</label>
+        <input type="text" name="zip"><br><br>
+        <label>Upload Photo:</label>
+        <input type="file" name="photo"><br><br>
+        <label>Email:</label>
+        <input type="email" name="mail"><br><br>
+        <label>Phone number:</label>
+        <input type="tel" name="phone"><br><br>
+        <label>Language Known:</label>
+        <input type="checkbox" value="English"> English<br>
+        <input type="checkbox" value="Hindi"> Hindi<br>
+        <input type="checkbox" value="Tamil"> Tamil<br><br>
+        <label>Additional Information:</label><br><br>
+        <textarea></textarea><br><br>
+        <input type="submit" value ="Submit">
+        <input type="reset" value ="Reset"> 
+        </form>
+    </body>
+</html>
